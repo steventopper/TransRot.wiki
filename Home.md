@@ -6,6 +6,4 @@
 
 For starters, the image and animation above show a TransRot simulated annealing optimization of the (H2O)8 nanoparticle using the TIP3P interaction potential. A number of interesting intermediate structures are observed in the video, courtesy of the Topper group at Cooper Union (http://engfac.cooper.edu/~topper). 
 
-The final cubic structure is well-known in the literature. A similar structure is obtained using the TIP4P potential; [see here](https://www-wales.ch.cam.ac.uk/~wales/CCD/TIP4P-water.html) and the animated gif from the Wales group shown below. 
-
-![](https://www-wales.ch.cam.ac.uk/~wales/CCD/TIP4P/animgif/TIP4P-8-anim.gif) 
+The final cubic structure is well-known in the literature. A similar structure is obtained using the TIP4P potential; [see here](https://www-wales.ch.cam.ac.uk/~wales/CCD/TIP4P-water.html).
