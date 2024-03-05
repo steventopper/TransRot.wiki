@@ -4,7 +4,7 @@
 
 [The World's Smallest Ice Cube - YouTube video](https://youtu.be/CSEFS6kfcV4?si=RvZetZOTEK_dtEyW)
 
-For starters, the image and animation above show a TransRot simulated annealing optimization of the (H2O)8 nanoparticle using the TIP3P interaction potential. A number of interesting intermediate structures are observed in the video, courtesy of the Topper group at Cooper Union (http://engfac.cooper.edu/~topper). 
+For starters, the image and animation above show a TransRot simulated annealing optimization of the (H2O)8 nanoparticle using the TIP3P interaction potential. A number of interesting intermediate structures are observed in the video, which is provided by the Topper group at Cooper Union (http://engfac.cooper.edu/~topper). 
 
 The final cubic structure is well-known in the literature. A similar structure is obtained using the TIP4P potential; [see here](https://www-wales.ch.cam.ac.uk/~wales/CCD/TIP4P-water.html). 
 -- RQT
