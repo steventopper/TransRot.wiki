@@ -1,6 +1,6 @@
 We are grateful to William Wang (The Lawrenceville School, NJ) for completing and sharing this implementation and case study for the TransRot community.
 
-This case study implements the OPLS-AA Lennard-Jones parameters for clusters which include one or more noble gas atoms. For rare gas atoms, the OPLS-AA model uses the famous Lennard-Jones equation
+This case study implements and demonstrates the OPLS-AA Lennard-Jones parameters for clusters which include one or more noble gas atoms. For rare gas atoms, the OPLS-AA model uses the famous Lennard-Jones equation
 $$U_{\mathrm{LJ}}(r_{ij})=4 \epsilon\left[\left(\frac{\sigma}{r_{ij}}\right)^{12}-\left(\frac{\sigma}{r_{ij}}\right)^6\right]$$
 where $r_{ij}$ is the distance between any two atoms, $\sigma$ is the distance at which the potential is zero, and $\epsilon$ is the well depth (see Figure 1 below). 
 
@@ -48,6 +48,29 @@ These parameters and atom types were added to the dbase.txt file as shown below.
 ![image](https://github.com/steventopper/TransRot/assets/90566086/4202c99c-3cbc-4cb3-b635-2e6ed1beae00)
 
 
+Simulations using the Lennard-Jones parameters were conducted in TransRot to determine minimum energy structures of pure noble gas clusters having 2 to 6 atoms. THis was done in order to compare the cluster structures and their energies to predictions by [Hoare and Pal](https://www.tandfonline.com/doi/abs/10.1080/00018737100101231), which are tabulated in the [Cambridge Energy Landscape Database](http://doye.chem.ox.ac.uk/jon/structures/LJ/tables.150.html). The energies and point groups of these clusters are given in Table 3.
 
+**Table 3. Literature Values for Energies of Minimum-Energy Cluster Structures**  
+
+|   Cluster size | Energy ($\epsilon$) | Point Group |
+|-----------:|-------------------|----------------------|
+|     2 atoms    |        -1.000000      |  $D_{\infty h}$ |
+|     3 atoms     |       -3.000000      |  $D_{3h}$ |
+|     4 atoms     |       -6.000000      |  $T_{d}$ |
+|     5 atoms     |       -9.103852      |  $D_{5h}$ |
+|     6 atoms     |      -12.712062      |  $O_{h}$ |
+
+
+Runtime configurations and the dbase.txt file are provided below. Four simulations were conducted for each single-atom cluster on a personal computer. The initial annealing temperature was generally set to 150K, based on the [melting point of xenon](https://www.ncbi.nlm.nih.gov/books/NBK540997/). Only helium clusters had their initial annealing temperature set to 25K, which was necessary due to helium's far weaker intermolecular forces. The box size parameter was set to $10\text{Å}$ for all systems to account for the larger 6-atom clusters. For comparison, TransRot outputs were converted into units of $\epsilon$ by dividing each final cluster energy by the original $\epsilon$ value in kcal/mole. 
+
+**Figure 3: Example - Annealed $\mathrm{Xe}_6$ Cluster Structure and Energy**
+
+![image](https://github.com/steventopper/TransRot/assets/90566086/f4688265-da5f-4917-85e2-872dfe84cda9)
+
+Optimized $\mathrm{Xe}_6$ cluster visualized in Avogadro. 
+
+![image](https://github.com/steventopper/TransRot/assets/90566086/9d897bc2-c999-457f-9c7b-2c83a9d4d5a2)
+
+The results of the study are shown below. 
 **(IN PROGRESS)**
 
