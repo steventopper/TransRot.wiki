@@ -41,7 +41,7 @@ The resulting interaction potentials are shown below in Figure 1.
 
 Key: red=He, blue=Ne, green=Ar, purple=Kr, yellow=Xe.
 
-These parameters and atom types were added to the dbase.txt file as shown below. Note that each atom is initially placed at the origin (0,0,0) . For other particles the collision radius may have to be estimated from the structure or the potential model, but here the OPLS-AA values of $\sigma$ are conveniently provided. Average atomic masses are used in each case, but individual isotope masses could alternately be used.
+These parameters and atom types were added to the dbase.txt file as shown below. Note that each atom is initially placed at the origin (0,0,0) . For other particles the collision radius may have to be estimated from the structure or the potential model, but here the OPLS-AA values of $\sigma$ are conveniently provided. We note that this parameter is only used in the initial placement of cluster atoms and can be adjusted quite a bit without affecting the final outcome. Average atomic masses are used in each case, but individual isotope masses could alternately be used.
 
 **Figure 2: Addition of rare gas atom types and parameters to the dbase.txt file**
 
