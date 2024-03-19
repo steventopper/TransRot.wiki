@@ -1,4 +1,4 @@
-We are grateful to William Wang (The Lawrenceville School, NJ) for volunteering to complete this case study and provide this implementation for the TransRot community.
+We are grateful to William Wang (The Lawrenceville School, NJ) for completing and sharing this implementation and case study for the TransRot community.
 
 This case study provides the OPLS-AA Lennard-Jones TransRot parameters for clusters which include one or more noble gas atoms. For rare gas atoms, the OPLS-AA model uses the famous Lennard-Jones equation
 $$U_{\mathrm{LJ}}(r_{ij})=4 \epsilon\left[\left(\frac{\sigma}{r_{ij}}\right)^{12}-\left(\frac{\sigma}{r_{ij}}\right)^6\right]$$
@@ -24,7 +24,7 @@ where ($C_{ij}$, $D_{ij})$ are parameters for the system of interest (all other 
 
 **Table 2. TransRot-ready TINKER OPLS-AA Noble Gas Parameters**
 
-|   Element  | $C_{ij}$ | $D_{ij}$ |
+|   Element  | $C_{ij}$  $\mathrm{(kcal\times Å^{6})/mole}$ | $D_{ij}$ $\mathrm{(kcal\times Å^{12})/mole}$|
 |-----------:|-------------------|---------------------------|
 |     He     |       22.30771482      |         6220.426757            |  
 |     Ne     |       127.4024728      |         58809.38436            |
@@ -34,9 +34,18 @@ where ($C_{ij}$, $D_{ij})$ are parameters for the system of interest (all other 
 
 The resulting interaction potentials are shown below in Figure 1.
 
-Figure 1. OPLS-AA Lennard-Jones interaction potentials for the noble gases.
+**Figure 1. OPLS-AA Lennard-Jones interaction potentials (kcal/mole) as a function of interparticle distance (Å) for the noble gases.**
 
 ![Fig1_87](https://github.com/steventopper/TransRot/assets/90566086/0ba023f6-4e66-4d85-a445-7efd2e975c99)
+
+
+Key: red=He, blue=Ne, green=Ar, purple=Kr, yellow=Xe.
+
+These parameters and atom types were added to the dbase.txt file as shown below. Note that each atom is initially placed at the origin (0,0,0) . For other particles the collision radius may have to be estimated from the structure or the potential model, but here the OPLS-AA values of $\sigma$ are conveniently provided. Average atomic masses are used in each case, but individual isotope masses could alternately be used.
+
+**Figure 2: Addition of rare gas atom types and parameters to the dbase.txt file**
+
+![image](https://github.com/steventopper/TransRot/assets/90566086/4202c99c-3cbc-4cb3-b635-2e6ed1beae00)
 
 
 
