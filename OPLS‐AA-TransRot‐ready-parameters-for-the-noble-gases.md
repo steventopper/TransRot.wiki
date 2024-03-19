@@ -1,8 +1,12 @@
-We are grateful to William Wang for volunteering to complete this case study and provide this implementation for the TransRot community.
+We are grateful to William Wang (The Lawrenceville School, NJ) for volunteering to complete this case study and provide this implementation for the TransRot community.
 
 This case study provides the OPLS-AA Lennard-Jones TransRot parameters for clusters which include one or more noble gas atoms. For rare gas atoms, the OPLS-AA model uses the famous Lennard-Jones equation
 $$U_{\mathrm{LJ}}(R)=4 \epsilon\left[\left(\frac{\sigma}{r_{ij}}\right)^{12}-\left(\frac{\sigma}{r_{ij}}\right)^6\right]$$
-where $r_{ij}$ is the distance between any two atoms, $\sigma$ is the distance at which the potential is zero, and $\epsilon$ is the well depth. The ($\epsilon$, $\sigma$) values were taken from [the OPLS-AA parameters document](https://dasher.wustl.edu/tinker/distribution/params/oplsaa.prm) provided by the [TINKER](https://dasher.wustl.edu/tinker/) molecular modeling project. The file provides $\epsilon$ in $\mathrm{kcal/mole}$ and $\sigma$ in Å, which are the same units required by TransRot; these are provided below in Table 1.
+where $r_{ij}$ is the distance between any two atoms, $\sigma$ is the distance at which the potential is zero, and $\epsilon$ is the well depth (see Figure 1). 
+
+
+
+The ($\epsilon$, $\sigma$) values were taken from [the OPLS-AA parameters document](https://dasher.wustl.edu/tinker/distribution/params/oplsaa.prm) provided by the [TINKER](https://dasher.wustl.edu/tinker/) molecular modeling project. The file provides $\epsilon$ in $\mathrm{kcal/mole}$ and $\sigma$ in Å, which are the same units required by TransRot; these are provided below in Table 1.
 
 
 **Table 1. TINKER OPLS-AA Noble Gas Parameters**
