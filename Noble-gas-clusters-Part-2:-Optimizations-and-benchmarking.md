@@ -1,4 +1,4 @@
-**IN PROGRESS**
+We are grateful to William Wang (The Lawrenceville School, NJ) for completing and sharing this case study for the TransRot community.
 
 **Optimizations of small noble gas clusters**
 
