@@ -78,4 +78,6 @@ One might guess that the energy at the end of tooth 2 is a local minimum. Howeve
 
 This behavior is actually desirable if the goal is to locate not only the global minimum structure, but also local minima / isomers / conformers (structures which are higher in energy than the global minimum-energy structure). As long as the system is not too large, TransRot can be used for this purpose as well by carrying out multiple quenches ("teeth") with slightly faster annealing rates, with magwalking turned off and the uppermost temperature scaling factor ($\alpha$, or "Temperature decrease per tooth" in the config.txt file) set equal to 1. 
 
+**End of Part 2**
 
+-WW and RQT
