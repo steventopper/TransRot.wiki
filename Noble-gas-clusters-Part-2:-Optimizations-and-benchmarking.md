@@ -63,7 +63,7 @@ The results of the study are shown below. We see that the correct lowest-energy 
 
 ![image](https://github.com/steventopper/TransRot/assets/90566086/f746e41b-f0fe-406e-b820-1bbe8b0414e0)
 
-**Discovery of local minima during annealing**
+**Possible discovery of local minima during annealing**
 
 In certain trials, energy values at the end of the last tooth occasionally oscillated between the minimum energy value and values clearly above the minimum energy values. For example, in one simulation of a 6-atom neon cluster, the following behavior was observed:
 
@@ -74,8 +74,8 @@ the global minimum-energy configuration, the energy at the end of tooth 2 is not
 quenches to an anomalously high-energy structure at the end of a tooth when a temperature drop occurs too quickly,
 leaving the cluster trapped on an energy shoulder as opposed to falling into an energy well. 
 
-One might guess that the energy at the end of tooth 2 is a local minimum. However, the 6-atom Lennard-Jones cluster is known (see [Daniel B. Faken's doctoral thesis](https://ui.adsabs.harvard.edu/abs/2001PhDT........57F/abstract))to have exactly two higher-energy isomers, with energies only about 0.409 $\epsilon$, or 0.0282 kcal/mol, above the global minimum. The energy of the structure at the end of tooth 2 is about 0.081 kcal/mol above the final value from tooth 4. At best this structure might represent an unresolved local minimum. 
+One might guess that the energy at the end of tooth 2 is a local minimum. However, the 6-atom Lennard-Jones cluster is known (see [Daniel B. Faken's doctoral thesis](https://ui.adsabs.harvard.edu/abs/2001PhDT........57F/abstract))to have exactly two higher-energy isomers, with energies only about 0.409 $\epsilon$, or 0.0282 kcal/mol, above the global minimum. The energy of the structure at the end of tooth 2 is about 0.081 kcal/mol above the final value from tooth 4. This structure might represent an unresolved local minimum, but without a gradient-based optimization of the structure it is difficult to tell for certain. 
 
-This behavior is actually desirable if the goal is to locate structures which are higher in energy than the global minimum-energy structure. As long as the system is not too large, TransRot can be used for this purpose as well by carrying out multiple quenches ("teeth") with slightly faster annealing rates, with magwalking turned off and the uppermost temperature scaling factor ($\alpha$) set equal to 1. This would be greatly aided by the use of a gradient-based optimization at the end of each tooth; development of a tool for this purpose is underway.
+This behavior is actually desirable if the goal is to locate not only the global minimum structure, but also local minima / isomers / conformers (structures which are higher in energy than the global minimum-energy structure). As long as the system is not too large, TransRot can be used for this purpose as well by carrying out multiple quenches ("teeth") with slightly faster annealing rates, with magwalking turned off and the uppermost temperature scaling factor ($\alpha$) set equal to 1. 
 
 
