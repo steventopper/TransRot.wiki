@@ -74,12 +74,8 @@ the global minimum-energy configuration, the energy at the end of tooth 2 is not
 quenches to an anomalously high-energy structure at the end of a tooth when a temperature drop occurs too quickly,
 leaving the cluster trapped on an energy shoulder as opposed to falling into an energy well. 
 
-One might guess that the energy at the end of tooth 2 is a local minimum. However, this is not the case since the 6-atom Lennard-Jones cluster is known to have a single higher-energy isomer with an energy only 0.0444$\epsilon$, or 
+One might guess that the energy at the end of tooth 2 is a local minimum. However, the 6-atom Lennard-Jones cluster is known (see [Daniel B. Faken's doctoral thesis](https://ui.adsabs.harvard.edu/abs/2001PhDT........57F/abstract))to have exactly two higher-energy isomers, with energies only about 0.409 $\epsilon$, or 0.0282 kcal/mol, above the global minimum. The energy of the structure at the end of tooth 2 is about 0.081 kcal/mol above the final value from tooth 4. At best this structure might represent an unresolved local minimum. 
 
-( This situation could likely be resolved by running the code for
-longer, increasing the number of Monte Carlo iterations, and/or altering the runtime parameters.
-On the other hand, sometimes this behavior is actually desirable if the goal is to locate structures
-which are higher in energy than the global minimum-energy structure.
+This behavior is actually desirable if the goal is to locate structures which are higher in energy than the global minimum-energy structure. As long as the system is not too large, TransRot can be used for this purpose as well by carrying out multiple quenches ("teeth") with slightly faster annealing rates, with magwalking turned off and the uppermost temperature scaling factor ($\alpha$) set equal to 1. This would be greatly aided by the use of a gradient-based optimization at the end of each tooth; development of a tool for this purpose is underway.
 
 
-**IN PROGRESS**
