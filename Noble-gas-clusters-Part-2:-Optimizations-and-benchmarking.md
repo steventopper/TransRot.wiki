@@ -2,7 +2,7 @@ We are grateful to William Wang (The Lawrenceville School, NJ) for completing an
 
 **Optimizations of small noble gas clusters**
 
-Simulations using the Lennard-Jones parameters given in the previous wiki post for the noble gases were conducted in TransRot to determine minimum energy structures of pure noble gas clusters having 2 to 6 atoms. This was done in order to compare the cluster structures and their energies to predictions by [Hoare and Pal](https://www.tandfonline.com/doi/abs/10.1080/00018737100101231), which are tabulated in the [Cambridge Energy Landscape Database](http://doye.chem.ox.ac.uk/jon/structures/LJ/tables.150.html). The energies and point groups of these clusters are given in Table 1.
+In Part 2, we use the OPLS-AA Lennard-Jones parameters established for noble gas atoms to carry out optimizations of small clusters. Simulations using the Lennard-Jones parameters given in the previous wiki post for the noble gases were conducted in TransRot to determine minimum energy structures of pure noble gas clusters having 2 to 6 atoms. This was done in order to compare the cluster structures and their energies to predictions by [Hoare and Pal](https://www.tandfonline.com/doi/abs/10.1080/00018737100101231), which are tabulated in the [Cambridge Energy Landscape Database](http://doye.chem.ox.ac.uk/jon/structures/LJ/tables.150.html). The energies and point groups of these clusters are given in Table 1.
 
 **Table 1. Literature Values for Energies of Minimum-Energy Cluster Structures**  
 
