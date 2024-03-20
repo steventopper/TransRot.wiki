@@ -1,5 +1,7 @@
 We are grateful to William Wang (The Lawrenceville School, NJ) for completing and sharing this implementation and the following case study for the TransRot community. 
 
+**Converting Lennard-Jones parameters to the TransRot standard form**
+
 In Part 1, we implement the OPLS-AA Lennard-Jones parameters for clusters which include one or more noble gas atoms. For rare gas atoms, the OPLS-AA model uses the famous Lennard-Jones equation
 $$U_{\mathrm{LJ}}(r_{ij})=4 \epsilon\left[\left(\frac{\sigma}{r_{ij}}\right)^{12}-\left(\frac{\sigma}{r_{ij}}\right)^6\right]$$
 where $r_{ij}$ is the distance between any two atoms, $\sigma$ is the distance at which the potential is zero, and $\epsilon$ is the well depth (see Figure 1 below). 
