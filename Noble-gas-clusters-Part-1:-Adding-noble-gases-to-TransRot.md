@@ -52,3 +52,4 @@ These parameters and atom types were added to the dbase.txt file as shown below.
 
 **End of Part 1**
 
+-WW and RQT
