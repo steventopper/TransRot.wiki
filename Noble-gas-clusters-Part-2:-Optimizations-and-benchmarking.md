@@ -71,9 +71,12 @@ In certain trials, energy values at the end of the last tooth occasionally oscil
 
 While the energies at the end of tooth 1, tooth 3, and tooth 4 are relatively close to the energy of
 the global minimum-energy configuration, the energy at the end of tooth 2 is not. The simulation
-hits a high-energy structure at the end of a tooth when a temperature drop occurs too quickly,
-leaving the cluster trapped on an energy shoulder as opposed to falling into an energy well. This
-is what likely occurred at tooth 2. This situation could likely be resolved by running the code for
+quenches to an anomalously high-energy structure at the end of a tooth when a temperature drop occurs too quickly,
+leaving the cluster trapped on an energy shoulder as opposed to falling into an energy well. 
+
+One might guess that the energy at the end of tooth 2 is a local minimum. However, this is not the case since the 6-atom Lennard-Jones cluster is known to have a single higher-energy isomer with an energy only 0.0444$\epsilon$, or 
+
+( This situation could likely be resolved by running the code for
 longer, increasing the number of Monte Carlo iterations, and/or altering the runtime parameters.
 On the other hand, sometimes this behavior is actually desirable if the goal is to locate structures
 which are higher in energy than the global minimum-energy structure.
