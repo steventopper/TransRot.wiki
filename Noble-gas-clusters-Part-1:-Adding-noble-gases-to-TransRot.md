@@ -11,7 +11,7 @@ The ($\epsilon$, $\sigma$) values were taken from [the OPLS-AA parameters docume
 
 **Table 1. TINKER OPLS-AA Noble Gas Parameters**
 
-|   Element      |$\sigma$ (Å) | $\varepsilon$ (kcal/mole) | $\varepsilon$ (Kelvin) |
+|   Element      |$\sigma$ (Å) | $\epsilon$ (kcal/mole) | $\epsilon$ (Kelvin) |
 |-----------:|-------------------|---------------------------|---------------------------|
 |     He     |       2.5560      |         0.0200            |         10.064            |  
 |     Ne     |       2.7800      |         0.0690            |         34.722            |
@@ -49,7 +49,7 @@ These parameters and atom types were added to the dbase.txt file as shown below.
 
 ![image](https://github.com/steventopper/TransRot/assets/90566086/4202c99c-3cbc-4cb3-b635-2e6ed1beae00)
 
-It should be noted that recent work has led to more accurate effective two-body interaction potentials for the rare gases. In particular, the model due to [Deiters and Sadus (2019)](https://pubs.aip.org/aip/jcp/article-abstract/150/13/134504/197130/Two-body-interatomic-potentials-for-He-Ne-Ar-Kr) appears to have resulted in a model which is both accurate and numerically efficient. 
+It should be noted that recent work has led to more accurate effective two-body interaction potentials for the rare gases. In particular, the model due to [Deiters and Sadus (2019)](https://pubs.aip.org/aip/jcp/article-abstract/150/13/134504/197130/Two-body-interatomic-potentials-for-He-Ne-Ar-Kr) appears to be both accurate and numerically efficient. 
 
 **End of Part 1**
 
