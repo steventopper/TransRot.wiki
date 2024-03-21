@@ -59,7 +59,7 @@ The results of the study are shown below. We see that the correct lowest-energy 
 |   | 6 | -5.503664 | -12.710541 | 0.0120 |
 
 
-**Figure 2.**
+**Figure 2. Configuration file used in this case study**
 
 ![image](https://github.com/steventopper/TransRot/assets/90566086/f746e41b-f0fe-406e-b820-1bbe8b0414e0)
 
