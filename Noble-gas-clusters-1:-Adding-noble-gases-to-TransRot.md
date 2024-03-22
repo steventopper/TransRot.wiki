@@ -47,7 +47,23 @@ These parameters and atom types were added to the dbase.txt file as shown below.
 
 **Figure 2: Addition of rare gas atom types and parameters to the dbase.txt file**
 
-![image](https://github.com/steventopper/TransRot/assets/90566086/4202c99c-3cbc-4cb3-b635-2e6ed1beae00)
+```
+1
+He      2.5560
+He      0    0    0    0.0000    0.0000    22.30771482    6220.426757   0   4.00260
+1
+Ne      2.7800
+Ne      0    0    0    0.0000    0.0000    127.4024728    58809.38436   0  20.180
+1
+Ar      3.4010
+Ar      0    0    0    0.0000    0.0000    1447.871451    2240628.193   0   39.9
+1
+Kr      3.6240
+Kr      0    0    0    0.0000    0.0000    2872.422947    6506950.779   0   83.80
+1
+Xe      3.9350
+Xe      0    0    0    0.0000    0.0000    6430.078987    23871775.86   0   131.29
+```
 
 It should be noted that recent work has led to more accurate effective two-body interaction potentials for the rare gases. In particular, the model due to [Deiters and Sadus (2019)](https://pubs.aip.org/aip/jcp/article-abstract/150/13/134504/197130/Two-body-interatomic-potentials-for-He-Ne-Ar-Kr) appears to be both accurate and numerically efficient. 
 
