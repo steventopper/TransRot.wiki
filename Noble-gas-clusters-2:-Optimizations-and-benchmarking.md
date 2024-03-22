@@ -17,13 +17,9 @@ In Part 2, we use the OPLS-AA Lennard-Jones parameters established for noble gas
 
 Runtime configurations and the dbase.txt file are provided below. Four simulations were conducted for each single-atom cluster on a personal computer. The initial annealing temperature was generally set to 150K, based on the [melting point of xenon](https://www.ncbi.nlm.nih.gov/books/NBK540997/). Only helium clusters had their initial annealing temperature set to 25K, which was necessary due to helium's far weaker intermolecular forces. The initial box size parameter was set to $10\text{Å}$ for all systems; the code automatically increased the box size to $15\text{Å}$ for the larger 6-atom clusters during the course of the run. For comparison, TransRot outputs were converted into units of $\epsilon$ by dividing each final cluster energy by the original $\epsilon$ value in kcal/mole. 
 
-**Figure 1: Example - annealed $\mathrm{Xe}_6$ cluster structure and energy**
+**Figure 1: Annealed $\mathrm{Xe}_6$ cluster structure visualized in [Avogadro](https://avogadro.cc/)**
 
-![image](https://github.com/steventopper/TransRot/assets/90566086/f4688265-da5f-4917-85e2-872dfe84cda9)
-
-Optimized $\mathrm{Xe}_6$ cluster visualized in Avogadro. 
-
-![image](https://github.com/steventopper/TransRot/assets/90566086/9d897bc2-c999-457f-9c7b-2c83a9d4d5a2)
+<img src="https://github.com/steventopper/TransRot/assets/90566086/0f3849d1-4bc4-40f7-98ce-427a6871e58c" width="250">
 
 The results of the study are shown below. Each annealing calculation took about 3 seconds or less on a single core. We see that the correct lowest-energy basin was located for all of the systems considered here, with percent deviations of 0.045% or less in all cases. Note that since TransRot does not currently implement a final gradient-based optimization, we do not expect to resolve the final structure with 0.0% deviation.
 
