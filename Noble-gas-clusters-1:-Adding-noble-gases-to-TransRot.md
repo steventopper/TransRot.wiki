@@ -38,10 +38,9 @@ The resulting interaction potentials are shown below in Figure 1.
 
 **Figure 1. OPLS-AA Lennard-Jones interaction potentials (kcal/mole) as a function of interparticle distance (Å) for the noble gases.**
 
-![Fig1_87](https://github.com/steventopper/TransRot/assets/90566086/0ba023f6-4e66-4d85-a445-7efd2e975c99)
+<img src="https://github.com/steventopper/TransRot/assets/90566086/69b96428-8419-46f0-bfca-403a7306f663" width="600" >
 
-
-Key: red=He, blue=Ne, green=Ar, purple=Kr, yellow=Xe.
+Key: red=He, blue=Ne, green=Ar, purple=Kr, orange=Xe.
 
 These parameters and atom types were added to the dbase.txt file as shown below. Note that each atom is initially placed at the origin (0,0,0) . For other particles the collision radius may have to be estimated from the structure or the potential model, but here the OPLS-AA values of $\sigma$ are conveniently provided. We note that this parameter is only used in the initial placement of cluster atoms and can be adjusted quite a bit without affecting the final outcome. Average atomic masses are used in each case, but individual isotope masses could alternately be used.
 
