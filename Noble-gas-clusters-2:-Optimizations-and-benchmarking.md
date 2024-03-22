@@ -25,7 +25,7 @@ Optimized $\mathrm{Xe}_6$ cluster visualized in Avogadro.
 
 ![image](https://github.com/steventopper/TransRot/assets/90566086/9d897bc2-c999-457f-9c7b-2c83a9d4d5a2)
 
-The results of the study are shown below. We see that the correct lowest-energy basin was located for all of the systems considered here, with percent deviations of 0.045% or less in all cases. Note that since TransRot does not currently implement a final gradient-based optimization, we do not expect to resolve the final structure with 0.0% deviation.
+The results of the study are shown below. Each annealing calculation took about 3 seconds or less on a single core. We see that the correct lowest-energy basin was located for all of the systems considered here, with percent deviations of 0.045% or less in all cases. Note that since TransRot does not currently implement a final gradient-based optimization, we do not expect to resolve the final structure with 0.0% deviation.
 
 **Table 2. Comparison of TransRot Optimized Energies to Literature Values**  
 
@@ -59,15 +59,49 @@ The results of the study are shown below. We see that the correct lowest-energy 
 |   | 6 | -5.503664 | -12.710541 | 0.0120 |
 
 
-**Figure 2. Configuration file used in this case study**
+**Figure 2. Configuration information used in this case study (config.txt)**
 
-![image](https://github.com/steventopper/TransRot/assets/90566086/f746e41b-f0fe-406e-b820-1bbe8b0414e0)
+```
+/Sawtooth Annealing Configuration Options
+//Use 2 or more spaces between label and value
+Max Temperature (K):                                  //150.0K (all) 25.0K (He)
+Moves per Point:                                      20000
+Points per Tooth:                                     10
+Points Added per Tooth:                               0
+Number of Teeth:                                      4
+Temperature Decrease per Tooth:                       0.8
+Max Translation Distance (Angstroms):                 0.25
+Magwalk Translation Multiplication Factor:            10.00
+Magwalk Translation Probability:                      0.1
+Max Rotation (Radians):                               0.523599
+Magwalk Rotation Probability:                         0.1
+Length of Cubic Space:                                10.00
+Max Failures During Propagation:                      20
+Use Input.xyz (true/false):                           false
+0K Finale (true/false):                               false
+Static Temperature (true/false):                      false
+Write Energies When Static Temperature (true/false):  true
+Override Interaction Parameters (true/false):         false
+Write Acceptance Ratios (true/false):                 true
+
+//Below are specifications for desired cluster size and noble gas i.e., He6
+```
 
 **Possible discovery of local minima during annealing**
 
 In certain trials, energy values at the end of the last tooth occasionally oscillated between the minimum energy value and values clearly above the minimum energy values. For example, in one simulation of a 6-atom neon cluster, the following behavior was observed:
 
-![image](https://github.com/steventopper/TransRot/assets/90566086/f4b39d9e-1e62-4644-9efc-027f9cf056e8)
+```
+...
+Initialization and propagation done in 0.027s
+Cluster movement constrained within cube with side length 15.0
+Starting Energy: -0.012837376980522992
+Energy at end of tooth 1: -0.8451735560158807
+Energy at end of tooth 2: -0.7956055590276574
+Energy at end of tooth 3: -0.848612785295177
+Energy at end of tooth 4: -0.876717108162562
+Annealing done in 2.798s.
+```
 
 While the energies at the end of tooth 1, tooth 3, and tooth 4 are relatively close to the energy of
 the global minimum-energy configuration, the energy at the end of tooth 2 is not. The simulation
