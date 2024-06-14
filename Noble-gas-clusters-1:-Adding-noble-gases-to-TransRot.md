@@ -64,7 +64,7 @@ Xe      3.9350
 Xe      0    0    0    0.0000    0.0000    6430.078987    23871775.86   0   131.29
 ```
 
-It should be noted that recent work has led to more accurate effective two-body interaction potentials for the rare gases. In particular, the model due to [Deiters and Sadus (2019)](https://pubs.aip.org/aip/jcp/article-abstract/150/13/134504/197130/Two-body-interatomic-potentials-for-He-Ne-Ar-Kr) appears to be both accurate and numerically efficient. 
+It should be noted that recent work has led to more accurate effective two-body interaction potentials for the rare gases. In particular, the model due to [Deiters and Sadus (2019)](https://pubs.aip.org/aip/jcp/article-abstract/150/13/134504/197130/Two-body-interatomic-potentials-for-He-Ne-Ar-Kr) appears to be both accurate and numerically efficient. However, the conventional wisdom in the literature supports the idea that for liquids (and nanoparticles), it may be more appropriate to use an effective two-body interaction potential than one which accurately describes the interaction between two otherwise isolated rare gas atoms, as explained in [Allen and Tildesley (2017)](https://academic.oup.com/book/27866).  
 
 **End of Part 1**
 
