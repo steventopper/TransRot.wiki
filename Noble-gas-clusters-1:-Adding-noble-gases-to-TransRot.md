@@ -6,7 +6,7 @@ In Part 1, we implement the OPLS-AA Lennard-Jones parameters for clusters which 
 $$U_{\mathrm{LJ}}(r_{ij})=4 \epsilon\left[\left(\frac{\sigma}{r_{ij}}\right)^{12}-\left(\frac{\sigma}{r_{ij}}\right)^6\right]$$
 where $r_{ij}$ is the distance between any two atoms, $\sigma$ is the distance at which the potential is zero, and $\epsilon$ is the well depth (see Figure 1 below). 
 
-The ($\epsilon$, $\sigma$) values were taken from [the OPLS-AA parameters document](https://dasher.wustl.edu/tinker/distribution/params/oplsaa.prm) provided by the [TINKER](https://dasher.wustl.edu/tinker/) molecular modeling project. The file provides $\epsilon$ in $\mathrm{kcal/mole}$ and $\sigma$ in Å, which are the same units required by TransRot; these are provided below in Table 1. Because Lennard-Jones energies are often given in units of Kelvin in the literature, $\epsilon$ is provided [in these units](https://www.weizmann.ac.il/oc/martin/tools/hartree.html) as well for purposes of comparison. 
+The ($\epsilon$, $\sigma$) values were taken from [the OPLS-AA parameters document](https://dasher.wustl.edu/tinker/) provided by the [TINKER](https://dasher.wustl.edu/tinker/) molecular modeling project. The file provides $\epsilon$ in $\mathrm{kcal/mole}$ and $\sigma$ in Å, which are the same units required by TransRot; these are provided below in Table 1. Because Lennard-Jones energies are often given in units of Kelvin in the literature, $\epsilon$ is provided [in these units](https://www.weizmann.ac.il/oc/martin/tools/hartree.html) as well for purposes of comparison. 
 
 
 **Table 1. TINKER OPLS-AA Noble Gas Parameters**
