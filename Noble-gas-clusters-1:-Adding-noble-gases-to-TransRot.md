@@ -1,4 +1,4 @@
-We are grateful to William Wang (The Lawrenceville School, NJ) for completing and sharing this implementation and the following case study for the TransRot community. 
+We are grateful to William Wang for completing and sharing this implementation and the following case study as a tutorial for the TransRot community. 
 
 **Converting Lennard-Jones parameters to the TransRot standard form**
 
