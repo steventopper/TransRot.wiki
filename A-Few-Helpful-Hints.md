@@ -6,7 +6,7 @@ As helpful hints occur to us, we'll share them here!
    1. First of all; are multiple runs finding the same structure? If not, there may be an issue with insufficient sampling. 
    2. Second of all; if i. is satisfied, are new lowest-energy structures appearing? If so, run some more sets. If not, run one more set just to be sure.
 
-* As an example, here are 5 energies from simulations of (NH<sub>4</sub>Cl)<sub>4</sub>. These are from the headers of the "Min*.xyz" output files that each run generates. We can see that condition 1. is satisfied already, but also that run #3 found a local minimum. This is a feature of simulated annealing at a finite rate; sometimes the algorithm will land in a local minimum. The degree of repetition in these five runs is nice, but we would probably add at least 15 more runs and make sure that no new minima are being located.
+* As an example, here are 5 energies from 5 simulations of (NH<sub>4</sub>Cl)<sub>4</sub>. These are from the headers of the "Min*.xyz" output files that each run generates. We can see that condition 1. is satisfied already, but also that run #3 found a local minimum. This is a feature of simulated annealing at a finite rate; sometimes the algorithm will land in a local minimum. The degree of repetition in these five runs is nice, but we would probably add at least 15 more runs and make sure that no new minima are being located.
 
 ```
 cat 2026*/Min* | grep Energy
